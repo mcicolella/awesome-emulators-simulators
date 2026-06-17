@@ -90,6 +90,7 @@ Awesome Emulators & Simulators
 |Name|Description|Category|Latest version|Emulated Micro(s)|Running platform(s)|Written in|Licence|Source code|
 |----|-----------|--------|--------------|-----------------|-------------------|----------|-------|-----------|
 |[simavr](https://github.com/buserror/simavr)|A lean and mean Atmel AVR simulator|Simulator||Different type of ATMega and ATTIny|Linux, Mac OSX|C|GNU GPL|[GitHub](https://github.com/buserror/simavr)
+|[Velxio](https://velxio.dev)|Fully local, open source Arduino simulator with a visual circuit canvas and in-browser code editor|Emulator|v3.0.0|AVR (ATmega328P), RP2040, ESP32|Web browser, Docker (self-hosted)|TypeScript, Python|AGPL-3.0|[GitHub](https://github.com/davidmonterocrespo24/velxio)
 
 
 ## Robotics
