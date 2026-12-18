@@ -84,6 +84,7 @@ Awesome Emulators & Simulators
 [ARM-js](http://biged.github.io/arm-js/arm-js.html)|An ARM emulator|Emulator||ARMv7-A|Chrome, Firefox|Javascript||[GitHub](https://github.com/ozaki-r/arm-js)
 [Intel 4004](http://e4004.szyc.org/)|Intel 4004 emulator with assembler e disassembler|Emulator||Intel 4004|All platforms|Javascript||
 [Unicorn](https://www.unicorn-engine.org/)|Lightweight multi-platform, multi-architecture CPU emulator framework|Emulator|1.0.1|Arm, Arm64 (Armv8), M68K, Mips, Sparc, & X86 (include X86_64)|Windows, Mac OSX, Linux, BSD, Solaris|Pure C language with bindings for Crystal, Clojure, Visual Basic, Perl, Rust, Haskell, Ruby, Python, Java, Go, .NET, Delphi/Pascal & MSVC|GPL v2|[GitHub](https://github.com/unicorn-engine/unicorn) 
+[Capsulith](https://github.com/nazeeh111/Capsulith)|Runs preserved ARM64 functions and their initialized state in Node or the browser|Emulator|0.3.1|ARM64|Node.js, browsers|JavaScript, Python|GPL v2|[GitHub](https://github.com/nazeeh111/Capsulith)
 
 ## Microcontrollers
 
