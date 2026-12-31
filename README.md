@@ -119,6 +119,7 @@ Awesome Emulators & Simulators
 
 |Name|Description|Category|Latest version|Emulated system(s)|Running platform(s)|Written in|Licence|Source code|
 |----|-----------|--------|--------------|------------------|-------------------|----------|-------|-----------|
+[Anachronano](https://github.com/surfine/Anachronano)|Runs the original iPod nano firmware using QEMU|Emulator|1.0.1|iPod nano 6G and 7G|macOS, iOS|Swift, C, Objective-C|MIT, GPL-2.0-or-later|[GitHub](https://github.com/surfine/Anachronano)
 [Cardpunch](http://www.kloth.net/services/cardpunch.php)|Cardpunch emulator to create a PNG or JPEG image of a punched card|Emulator|||Web browser|PHP|N/A|N/A
 [Enigma Machine Emulator](http://enigma.louisedade.co.uk/)|Emulating Navy M3 and M4 Enigma Machines.|Emulator|||Web browser|Javascript|N/A|[Source code](http://enigma.louisedade.co.uk/jssource.html)
 [MovSim](http://www.movsim.org)|Multi-model open-source vehicular-traffic simulator|Simulator|1.6.0||All platforms|Java|GPL v3|[GitHub](https://github.com/movsim/movsim)
