@@ -90,6 +90,7 @@ Awesome Emulators & Simulators
 |Name|Description|Category|Latest version|Emulated Micro(s)|Running platform(s)|Written in|Licence|Source code|
 |----|-----------|--------|--------------|-----------------|-------------------|----------|-------|-----------|
 |[simavr](https://github.com/buserror/simavr)|A lean and mean Atmel AVR simulator|Simulator||Different type of ATMega and ATTIny|Linux, Mac OSX|C|GNU GPL|[GitHub](https://github.com/buserror/simavr)
+|[SMB Circuit Lab](https://smbrobotic.com/arduino-esp32-simulator/)|Free browser simulator that checks the wiring before running and includes ready student projects|Simulator||Arduino Uno, Nano, Mega 2560, ESP32, ESP8266|Web browser|JavaScript|Free to use (closed source)|Not available
 
 
 ## Robotics
